@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raíz cúbica en casa: medir cajas, macetas y depósitos cúbicos</title>
+<meta name="description" content="Cómo usar la raíz cúbica para pasar de litros o cm³ a la medida del lado de una caja, una maceta o un depósito cúbico. Ejemplos resueltos y comprobados.">
+<style>
+body{font-family:Georgia,"Times New Roman",serif;max-width:760px;margin:0 auto;padding:24px 18px 60px;line-height:1.7;color:#222;background:#fffdf8}
+h1{font-family:"Segoe UI",Arial,sans-serif;color:#1f3b57;line-height:1.25}
+h2{font-family:"Segoe UI",Arial,sans-serif;color:#1f3b57;margin-top:2em}
+img{max-width:100%;height:auto;border:1px solid #e4dcc8;border-radius:6px;margin:12px 0}
+.caja{background:#eef4fa;border-left:5px solid #1f3b57;padding:12px 16px;margin:18px 0}
+footer{margin-top:3em;font-size:.92em;color:#555;border-top:1px solid #ddd;padding-top:14px}
+</style>
+</head>
+<body>
+<h1>Raíz cúbica en casa: cómo pasar de litros a la medida del lado</h1>
+<p>Muchas veces sabemos cuánto cabe en un recipiente, pero no cuánto mide. Una tienda dice «depósito de 125 litros» o «maceta de 3 litros», y nosotros queremos saber si entra en un hueco de la estantería. Si el recipiente es un cubo, la respuesta está en la raíz cúbica. En esta página lo explicamos con ejemplos de casa, paso a paso y sin fórmulas raras.</p>
+
+<h2>La idea en una frase</h2>
+<p>En un cubo, el volumen es el lado multiplicado tres veces por sí mismo: V = a × a × a = a³. Si conocemos el volumen y queremos el lado, hacemos lo contrario: a = ∛V. La raíz cúbica «deshace» el cubo.</p>
+<img src="cubo-volumen-arista.png" alt="Dibujo de un cubo con sus tres aristas marcadas con la letra a, la fórmula V = a³, la fórmula a = raíz cúbica de V y el ejemplo de 512 cm³ con lado de 8 cm" width="900" height="500">
+<p>Ejemplo rápido: una caja cúbica de 512 cm³ tiene un lado de 8 cm, porque 8 × 8 × 8 = 512.</p>
+
+<h2>El truco de los litros</h2>
+<p>Un litro es exactamente 1 000 cm³, es decir, un cubo de 10 cm de lado. Por eso hay un patrón muy cómodo: si los litros son un cubo perfecto (1, 8, 27, 64, 125, 216…), el lado en centímetros es su raíz cúbica multiplicada por 10.</p>
+<img src="tabla-litros-lado.png" alt="Tabla que relaciona el volumen de un depósito cúbico en litros con su lado: 1 L 10 cm, 8 L 20 cm, 27 L 30 cm, 64 L 40 cm, 125 L 50 cm y 216 L 60 cm" width="900" height="520">
+<div class="caja"><strong>Ejemplo:</strong> un depósito cúbico de 125 litros equivale a 125 000 cm³. Como 125 = 5³, el lado mide 5 × 10 = 50 cm. Comprobación: 50 × 50 × 50 = 125 000 cm³.</div>
+
+<h2>Cuando el número no es exacto: la maceta de 3 litros</h2>
+<p>La mayoría de los volúmenes no son cubos perfectos. Imagina una maceta cúbica de 3 litros, o sea 3 000 cm³. ¿Cuánto mide su lado? Sin calculadora podemos acotarlo en tres pasos:</p>
+<ol>
+<li><strong>Busca dos cubos vecinos.</strong> 14³ = 2 744 y 15³ = 3 375. El 3 000 está entre ellos, así que el lado está entre 14 y 15 cm.</li>
+<li><strong>Prueba un decimal.</strong> 14,4³ ≈ 2 986 (un poco menos de 3 000) y 14,5³ ≈ 3 049 (un poco más).</li>
+<li><strong>Decide.</strong> El valor está entre 14,4 y 14,5, más cerca de 14,4. El lado mide unos 14,4 cm.</li>
+</ol>
+<img src="estimar-raiz-cubica-3000.png" alt="Recta numérica entre 14 y 15 que muestra 14 al cubo igual a 2744, 15 al cubo igual a 3375 y la raíz cúbica de 3000 marcada cerca de 14,4" width="900" height="420">
+<p>Para una estantería, saber que la maceta mide algo más de 14 cm de lado ya basta para decidir si cabe.</p>
+
+<h2>Duplicar el volumen no duplica el lado</h2>
+<p>Este es el error más frecuente. Si tienes una caja de 10 cm de lado (1 000 cm³) y quieres otra con el doble de capacidad (2 000 cm³), el lado nuevo no es 20 cm. Es ∛2 000 ≈ 12,6 cm. Al duplicar el volumen, el lado solo se multiplica por ∛2, que es aproximadamente 1,26.</p>
+<p>Y al revés: si duplicas el lado, el volumen se multiplica por 8. Una caja de 20 cm de lado guarda 8 000 cm³, ocho veces más que la de 10 cm. Por eso una caja que «parece un poco más grande» puede guardar muchísimo más.</p>
+
+<h2>Errores que conviene evitar</h2>
+<ul>
+<li><strong>Dividir entre 3.</strong> ∛27 no es 9; es 3.</li>
+<li><strong>Mezclar unidades.</strong> Pasa primero los litros a cm³ (multiplica por 1 000) y después saca la raíz. Así el resultado sale en centímetros.</li>
+<li><strong>Usar la fórmula en recipientes que no son cubos.</strong> Un cubo tiene los tres lados iguales. Si la caja es más larga que alta, necesitas otras medidas.</li>
+</ul>
+
+<h2>Practica</h2>
+<p>1) Un cubo de 27 litros: ¿cuánto mide su lado? 2) Una caja de 343 cm³: ¿cuánto mide cada arista? 3) Si un cubo pasa de 8 cm a 16 cm de lado, ¿cuántas veces aumenta su volumen?</p>
+<p><em>Soluciones:</em> 1) 27 L = 27 000 cm³ y ∛27 000 = 30 cm. 2) ∛343 = 7 cm. 3) Aumenta 8 veces (de 512 cm³ a 4 096 cm³).</p>
+<p>Si quieres repasar la tabla de cubos perfectos, el truco de la última cifra y cómo simplificar raíces como ∛54, puedes <a href="https://alicia-calculadora.com/raiz-cubica/">ver el ejemplo completo</a> con su calculadora paso a paso.</p>
+
+<footer>
+<p>Esta página la ha preparado el equipo de Calculadora Alicia. El texto se redactó con ayuda de una herramienta de inteligencia artificial y lo revisamos a mano. Todas las cuentas se comprobaron con un programa antes de publicarlas. Las imágenes son esquemas hechos por nosotros.</p>
+</footer>
+</body>
+</html>
